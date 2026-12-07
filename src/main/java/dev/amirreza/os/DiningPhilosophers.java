@@ -24,11 +24,12 @@ public final class DiningPhilosophers {
             Future<?>[] workers = new Future<?>[PHILOSOPHER_COUNT];
             for (int id = 0; id < PHILOSOPHER_COUNT; id++) {
                 final int philosopher = id;
-                workers[id] = pool.submit(() -> {
+                workers[id] = pool.submit((Callable<Void>) () -> {
                     for (int round = 0; round < roundsPerPhilosopher; round++) {
                         dine(philosopher, forks, room);
                         meals.incrementAndGet();
                     }
+                    return null;
                 });
             }
             for (Future<?> worker : workers) worker.get(10, TimeUnit.SECONDS);
