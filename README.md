@@ -1,5 +1,7 @@
 # Operating Systems Problems
 
+[![CI](https://github.com/AmirrezaBakhshi/OS-problems/actions/workflows/ci.yml/badge.svg)](https://github.com/AmirrezaBakhshi/OS-problems/actions/workflows/ci.yml)
+
 A collection of operating-systems concepts implemented in Java. The current example demonstrates the **Dining Philosophers** synchronization problem using threads and semaphores.
 
 ## Dining Philosophers
